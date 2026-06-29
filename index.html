@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Agent & Prompt Engineer | Shaxsiy Portfolio</title>
+    <meta name="description" content="Sun'iy intellekt agentlari, Telegram botlar, Instagram AI integratsiyasi, rasm/video yaratish va premium Prompt Engineering xizmatlari.">
+    <!-- Google Fonts: Outfit & Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Three.js 3D Fon -->
+    <div id="canvas-container"></div>
+
+    <!-- Yuklanish Ekran (Preloader) -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="cyber-spinner"></div>
+            <p class="loading-text">KIBER TIZIM YUKLANMOQDA...</p>
+        </div>
+    </div>
+
+    <!-- Navigatsiya (Header) -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon"><i class="fa-solid fa-brain"></i></span>
+            <span class="logo-text">AI<span>AGENT</span></span>
+        </div>
+        <nav class="nav-menu" id="navMenu">
+            <a href="#hero" class="nav-link active">Bosh sahifa</a>
+            <a href="#services" class="nav-link">Xizmatlar</a>
+            <a href="#about" class="nav-link">Men haqimda</a>
+            <a href="#goal" class="nav-link">Maqsadim</a>
+            <a href="#skills" class="nav-link">Ko'nikmalar</a>
+            <a href="#contact" class="nav-link">Aloqa</a>
+        </nav>
+        <div class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Asosiy Qism (Hero) -->
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-info">
+                <div class="badge"><i class="fa-solid fa-bolt"></i> SUN'IY INTELLEKT TIZIMLARI</div>
+                <h1 class="hero-title">KOD VA INTELLEKT <br><span class="highlight">BIRLASHGAN JOYDA</span></h1>
+                <p class="hero-subtitle">
+                    Sizning biznesingiz va ijtimoiy tarmoqlaringiz uchun premium darajadagi AI yechimlari, avtomatlashtirilgan Telegram botlar va kiber-tizimlar.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Bog'lanish</a>
+                    <a href="#services" class="btn btn-secondary"><i class="fa-solid fa-layer-group"></i> Xizmatlar</a>
+                </div>
+            </div>
+            
+            <div class="hero-terminal">
+                <div class="terminal-header">
+                    <div class="terminal-buttons">
+                        <span class="term-btn red"></span>
+                        <span class="term-btn yellow"></span>
+                        <span class="term-btn green"></span>
+                    </div>
+                    <span class="terminal-title">agent_status.py</span>
+                </div>
+                <div class="terminal-body" id="terminalBody">
+                    <div class="terminal-line"><span class="prompt">>>></span> <span class="command">import ai_agent</span></div>
+                    <div class="terminal-line"><span class="prompt">>>></span> <span class="command">agent = ai_agent.init()</span></div>
+                    <div class="terminal-line"><span class="prompt">>>></span> <span class="command">print(agent.status)</span></div>
+                    <div class="terminal-line output">[ONLINE] Active and ready to scale.</div>
+                    <div class="terminal-line"><span class="prompt">>>></span> <span class="command">print(agent.mission)</span></div>
+                    <div class="terminal-line output">"Connect. Automate. Scale."</div>
+                    <div class="terminal-line"><span class="prompt">>>></span> <span class="command">agent.execute_prompt_engineering()</span></div>
+                    <div class="terminal-line output typing-effect">Tizim yuklanmoqda: 100% muvaffaqiyatli...</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#services">
+                <span>Skroll qiling</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Xizmatlar Bo'limi (Services) -->
+    <section id="services" class="services-section">
+        <div class="section-header">
+            <span class="section-badge">IMKONIYATLAR</span>
+            <h2 class="section-title">PREMIUM <span class="highlight">XIZMATLAR</span></h2>
+            <div class="section-line"></div>
+        </div>
+        
+        <div class="services-grid">
+            <!-- Xizmat 1 -->
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <h3 class="service-title">Prompt Engineering</h3>
+                <p class="service-desc">LLM (ChatGPT, Claude, Gemini) uchun premium promptlar yaratish, to'g'ri integratsiya va tizim ko'rsatmalarini nozik sozlash.</p>
+                <div class="card-glow"></div>
+            </div>
+
+            <!-- Xizmat 2 -->
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-robot"></i></div>
+                <h3 class="service-title">AI Agentlar & Avtomatlashtirish</h3>
+                <p class="service-desc">Mustaqil qaror qabul qiluvchi va ma'lumotlarni tahlil qiluvchi aqlli sun'iy intellekt agentlarini yaratish.</p>
+                <div class="card-glow"></div>
+            </div>
+
+            <!-- Xizmat 3 -->
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-brands fa-telegram"></i></div>
+                <h3 class="service-title">Telegram Bot & AI Integratsiya</h3>
+                <p class="service-desc">Aqlli AI yordamchilar ulingan, murakkab logikali va to'liq avtomatlashgan Telegram botlar yaratish.</p>
+                <div class="card-glow"></div>
+            </div>
+
+            <!-- Xizmat 4 -->
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-brands fa-instagram"></i></div>
+                <h3 class="service-title">Instagram AI Integratsiya</h3>
+                <p class="service-desc">Instagram Direct va izohlarga avtomatik javob beruvchi, savdoni oshiruvchi AI yordamchilarni ulash.</p>
+                <div class="card-glow"></div>
+            </div>
+
+            <!-- Xizmat 5 -->
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+                <h3 class="service-title">Premium Veb-saytlar</h3>
+                <p class="service-desc">AI integratsiyasiga ega bo'lgan, super-zamonaviy, 3D animatsiyali va kiber dizayndagi veb-saytlar yaratish.</p>
+                <div class="card-glow"></div>
+            </div>
+
+            <!-- Xizmat 6 -->
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-file-video"></i></div>
+                <h3 class="service-title">AI Rasm & Video Yaratish</h3>
+                <p class="service-desc">Midjourney, Stable Diffusion, Luma va Sora yordamida yuqori sifatli, premium darajadagi media kontent yaratish.</p>
+                <div class="card-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Men Haqimda Bo'limi (About Me) -->
+    <section id="about" class="about-section">
+        <div class="section-header">
+            <span class="section-badge">BIO</span>
+            <h2 class="section-title">MEN <span class="highlight">HAQIMDA</span></h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="about-container">
+            <div class="about-visual">
+                <div class="cyber-avatar-wrapper">
+                    <!-- Foydalanuvchining shaxsiy rasmi -->
+                    <img src="profile.jpg" alt="AI Agent Developer Robot" class="cyber-avatar">
+                    
+                    <!-- 3D aylanuvchi telegram ikonkasi (foydalanuvchi qo'li ustida joylashtiriladi) -->
+                    <a href="https://t.me/o1_abduvaliyevv" target="_blank" class="floating-element telegram-glowing" style="--delay: 0s; --x-pos: 15%; --y-pos: 42%;">
+                        <i class="fab fa-telegram"></i>
+                    </a>
+
+                    <!-- 3D aylanuvchi instagram ikonkasi (foydalanuvchi qo'li ustida joylashtiriladi) -->
+                    <a href="https://instagram.com/sodiqiy.ai" target="_blank" class="floating-element instagram-glowing" style="--delay: 2s; --x-pos: 85%; --y-pos: 42%;">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <!-- Floating Code Cards -->
+                    <div class="floating-code code-left" style="--delay: 1s; --x-pos: 8%; --y-pos: 20%;">
+                        <pre><code>import ai_agent
+class Agent:
+    model="GPT-5"</code></pre>
+                    </div>
+
+                    <div class="floating-code code-right" style="--delay: 3s; --x-pos: 88%; --y-pos: 20%;">
+                        <pre><code>def build():
+    return success</code></pre>
+                    </div>
+
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-ring-outer"></div>
+                </div>
+            </div>
+
+            <div class="about-text">
+                <h3 class="about-heading">Prompt Engineer & AI Avtomatlashtirish Muhandisi</h3>
+                <p class="about-description">
+                    Salom! Men sun'iy intellekt texnologiyalarini rivojlantirish va ularni real hayotdagi loyihalarga integratsiya qilish bilan shug'ullanaman. Mening asosiy maqsadim — murakkab jarayonlarni avtomatlashtirish, Telegram bot va ijtimoiy tarmoqlar orqali biznesingiz samaradorligini o'n barobarga oshirishdir.
+                </p>
+                <p class="about-description">
+                    Siz uchun eng mukammal promptlarni yozish orqali neyron tarmoqlardan (GPT, Claude, Gemini, Midjourney) maksimal darajada foydalanishga yordam beraman. Har bir loyiha premium klassda va to'liq avtomatlashgan holatda topshiriladi.
+                </p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">50+</span>
+                        <span class="stat-label">AI Botlar</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">99%</span>
+                        <span class="stat-label">Aniqlik (Accuracy)</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">30+</span>
+                        <span class="stat-label">Muvaffaqiyatli Bizneslar</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mening Maqsadim Bo'limi (My Goal) -->
+    <section id="goal" class="goal-section">
+        <div class="section-header">
+            <span class="section-badge">KELAJAK</span>
+            <h2 class="section-title">MENING <span class="highlight">MAQSADIM</span></h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="goal-container">
+            <div class="goal-intro">
+                <div class="goal-age-badge">17 YOSHDAMAN</div>
+                <p class="goal-main-text">
+                    "Men nega aynan shu yo'nalishni tanladim? Chunki Sun'iy Intellekt (AI) hozirgi kunda dunyodagi eng tez rivojlanayotgan va eng talabgir sohalardan biri bo'lib bormoqda."
+                </p>
+            </div>
+
+            <div class="goal-roadmap">
+                <!-- Roadmap Item 1 -->
+                <div class="roadmap-card">
+                    <div class="roadmap-number">01</div>
+                    <div class="roadmap-content">
+                        <h3>Hozirgi Holat</h3>
+                        <p>17 yoshda amaliy Prompt Engineering, AI Agentlar va Telegram botlar yaratish, hamda avtomatlashtirilgan kiber-tizimlar qurish bilan shug'ullanaman.</p>
+                    </div>
+                </div>
+
+                <!-- Roadmap Item 2 -->
+                <div class="roadmap-card">
+                    <div class="roadmap-number">02</div>
+                    <div class="roadmap-content">
+                        <h3>O'sish va Tayyorgarlik</h3>
+                        <p>Bir joyda to'xtab qolmayman! Hozirda global darajada ishlash va kelajakdagi maqsadlarim uchun <strong>Ingliz tili</strong> va <strong>Matematika</strong> fanlarini chuqur o'rganmoqdaman.</p>
+                    </div>
+                </div>
+
+                <!-- Roadmap Item 3 -->
+                <div class="roadmap-card">
+                    <div class="roadmap-number">03</div>
+                    <div class="roadmap-content">
+                        <h3>Kelajak Rejalari</h3>
+                        <p>Kelajakda men Sun'iy Intellektning poydevori bo'lgan <strong>Machine Learning (ML)</strong> yo'nalishini chuqur o'rganmoqchiman va yirik model yaratuvchisi bo'lmoqchiman, Inshaalloh.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ko'nikmalar Bo'limi (Skills) -->
+    <section id="skills" class="skills-section">
+        <div class="section-header">
+            <span class="section-badge">KAFOLAT</span>
+            <h2 class="section-title">TEXNIK <span class="highlight">KO'NIKMALAR</span></h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="skills-container">
+            <div class="skills-list">
+                <!-- Skill 1 -->
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Prompt Engineering</span>
+                        <span class="skill-val">98%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 98%;"></div>
+                    </div>
+                </div>
+
+                <!-- Skill 2 -->
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">AI Agentlar & Chatbotlar</span>
+                        <span class="skill-val">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 95%;"></div>
+                    </div>
+                </div>
+
+                <!-- Skill 3 -->
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Python / JavaScript (Node.js)</span>
+                        <span class="skill-val">88%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 88%;"></div>
+                    </div>
+                </div>
+
+                <!-- Skill 4 -->
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">AI Rasm & Video Yaratish (Midjourney, Sora)</span>
+                        <span class="skill-val">92%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 92%;"></div>
+                    </div>
+                </div>
+
+                <!-- Skill 5 -->
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Instagram & Telegram API Integratsiyalari</span>
+                        <span class="skill-val">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%;"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skills-graphic">
+                <div class="skills-orb-container">
+                    <div class="skills-orb">
+                        <div class="orb-core"><i class="fa-solid fa-microchip"></i></div>
+                        <div class="orb-ring ring-1"></div>
+                        <div class="orb-ring ring-2"></div>
+                        <div class="orb-ring ring-3"></div>
+                    </div>
+                    <p class="orb-label">Sun'iy Intellekt Tizimi Faol</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aloqa Bo'limi (Contact) -->
+    <section id="contact" class="contact-section">
+        <div class="section-header">
+            <span class="section-badge">BOG'LANISH</span>
+            <h2 class="section-title">LOYIHANGIZNI <span class="highlight">BOSHLANG</span></h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info-panel">
+                <h3>Keling, hamkorlik qilamiz!</h3>
+                <p>Biznesingiz yoki g'oyangiz uchun premium darajadagi AI agent, telegram bot yoki Instagram integratsiyasini yaratmoqchimisiz? Menga yozing yoki quyidagi havolalar orqali bog'laning.</p>
+                
+                <div class="contact-methods">
+                    <a href="https://t.me/o1_abduvaliyevv" target="_blank" class="contact-card telegram">
+                        <div class="icon"><i class="fab fa-telegram"></i></div>
+                        <div class="details">
+                            <span class="label">Telegram</span>
+                            <span class="value">@o1_abduvaliyevv</span>
+                        </div>
+                    </a>
+                    <a href="https://instagram.com/sodiqiy.ai" target="_blank" class="contact-card instagram">
+                        <div class="icon"><i class="fab fa-instagram"></i></div>
+                        <div class="details">
+                            <span class="label">Instagram</span>
+                            <span class="value">@sodiqiy.ai</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <form id="contactForm" class="cyber-form">
+                    <div class="form-group">
+                        <label for="name">Ismingiz</label>
+                        <input type="text" id="name" required placeholder="Masalan: Jamshid">
+                    </div>
+                    <div class="form-group">
+                        <label for="telegram">Telegram username yoki Telefon</label>
+                        <input type="text" id="telegram" required placeholder="Masalan: @username">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Loyiha haqida qisqacha</label>
+                        <textarea id="message" rows="4" required placeholder="Qanday tizim yoki bot yaratmoqchisiz..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">
+                        <span>XABAR YUBORISH</span> <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+                <div id="formSuccess" class="form-success-msg">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <p>Xabaringiz muvaffaqiyatli yuborildi! Tez orada bog'lanaman.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 AI Agent & Prompt Engineer Portfolio. Barcha huquqlar himoyalangan.</p>
+            <p class="design-credit">Premium Cyber Design by Antigravity AI</p>
+        </div>
+    </footer>
+
+    <!-- AI Chatbot Assistent Widget -->
+    <div class="ai-widget-container">
+        <button id="aiWidgetToggle" class="ai-widget-toggle">
+            <i class="fa-solid fa-robot"></i>
+            <span class="pulse-ring"></span>
+        </button>
+        
+        <div id="aiChatWindow" class="ai-chat-window">
+            <div class="chat-header">
+                <div class="chat-avatar"><i class="fa-solid fa-brain"></i></div>
+                <div class="chat-title-info">
+                    <h4>Sodiqiy AI</h4>
+                    <span>Onlayn Assistent</span>
+                </div>
+                <button id="aiChatClose" class="chat-close-btn">&times;</button>
+            </div>
+            
+            <div class="chat-body" id="chatBody">
+                <div class="chat-msg bot">
+                    Salom! Men Abduvaliyevning sun'iy intellekt yordamchisiman. Sizga qanday yordam bera olaman?
+                </div>
+                <!-- Action chips -->
+                <div class="chat-chips" id="chatChips">
+                    <button class="chat-chip" data-question="mutaxassislik">Mutaxassisligi nima?</button>
+                    <button class="chat-chip" data-question="maqsad">Kelajakdagi maqsadlari?</button>
+                    <button class="chat-chip" data-question="xizmatlar">Qanday xizmatlar bor?</button>
+                    <button class="chat-chip" data-question="boglanish">Aloqaga chiqish</button>
+                </div>
+            </div>
+
+            <!-- API Key Sozlamalar Bo'limi -->
+            <div class="api-settings-panel" id="apiSettingsPanel">
+                <label for="geminiApiKey">Gemini API kaliti (ixtiyoriy):</label>
+                <input type="password" id="geminiApiKey" placeholder="AI bilan jonli muloqot uchun...">
+                <div class="api-settings-actions">
+                    <button id="saveApiKeyBtn" class="api-save-btn"><i class="fa-solid fa-floppy-disk"></i> Saqlash</button>
+                    <span id="saveStatus" class="save-status-msg"></span>
+                </div>
+                <p class="api-help">Kalit kiritilsa, AI jonli javob beradi. Kalit faqat brauzeringizda saqlanadi.</p>
+            </div>
+            
+            <div class="chat-footer">
+                <button id="toggleApiSettings" class="settings-btn" title="API sozlamalari"><i class="fa-solid fa-gear"></i></button>
+                <input type="text" id="chatInput" placeholder="Savolingizni yozing...">
+                <button id="chatSendBtn" class="chat-send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="three-bg.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
